@@ -14,23 +14,23 @@ Note that the totals are somewhat skewed. When I match a Chilkat method in Chilk
 
 I ran the numbers and here's what I got:
 
-ChilkatVFP version - **1.57**
+ChilkatVFP version - **1.59**
 
-Total Properties - **2637**
+Total Properties - **2693**
 
-Total Methods - **9697**
+Total Methods - **9843**
 
-Total Access methods - **2590**
+Total Access methods - **2647**
 
-Total Assign methods - **2599**
+Total Assign methods - **2656**
 
 --
 
-Total Elements - **12334**
+Total Elements - **12536**
 
-Total NonAccess/Assign Methods - **4508**
+Total NonAccess/Assign Methods - **4540**
 
-Total Properties and NonAccess/Assign Methods - **7145**
+Total Properties and NonAccess/Assign Methods - **7267**
 
 --
 

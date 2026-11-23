@@ -550,6 +550,13 @@ CHILKAT_CSP_COM_CALL = [Chilkat_9_5_0.Csp] && Variable not needed in ChilkatVFP
 
 ************************************************
 
+** Formats Com Call
+** The Formats Class was created in Version 11.7.0. No versioning necessary.
+
+CHILKAT_FORMATS_COM_CALL = [Chilkat.Formats] && Variable not needed in ChilkatVFP
+
+************************************************
+
 ** Ftp2 Com Call
 
 #DEFINE CHILKAT_FTP2_COM_CALL

@@ -1,11 +1,11 @@
 Lparameters toUpdateObject
 Local lcDate, ldDate
 
-lcDate = '20261023'
+lcDate = '20261123'
 
 With m.toUpdateObject
-	.VersionNumber    = '1.58 - ' + lcDate
-	.AvailableVersion = 'VFPX Deployment-1.58.9792-' + lcDate
+	.VersionNumber    = '1.59 - ' + lcDate
+	.AvailableVersion = 'VFPX Deployment-1.59.9823-' + lcDate
 	.Notes            = GetReleaseNotes()
 Endwith
 
@@ -19,6 +19,15 @@ Procedure GetReleaseNotes
 
 Text to lcNote NoShow
 # Release History
+
+### 2026-11-23 Version 1.59
+
+   1) QR Code and Barcode support via the new Formats class.
+   2) Compatibility with Chilkat version 11.7.0.
+   3) Added plenty of updated documentation to properties/methods in code. This will be an ongoing project.
+   4) Added three missing properties.
+   5) Task/TaskChain had no cEventHandler class set, now fixed. 
+   6) Cert/PrivateKey had no cEventHandler class set if relevant, now fixed.	
 
 ### 2026-10-23 Version 1.58
 

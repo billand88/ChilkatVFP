@@ -321,8 +321,11 @@ The methods of the ValidateProperty class are:
 |SOCKSVersion| Method run to validate the data for the SOCKSVersion property. |
 |SSLAllowedCiphers| Method run to validate the data for the SSLAllowedCiphers property. |
 |SSLProtocol| Method run to validate the data for the SSLProtocol property. |
-|StructTmMonth| Method run to validate the data for the StructTmMonth property
+|StructTmMonth| Method run to validate the data for the StructTmMonth property. |
+|Tag_Validate| Method run to validate the data for the Tag property. |
+|TlsPinSet| Method run to validate the data for the TlsPinSet property. |
 |TlsPref| Method run to validate the data for the TlsPref property. |
+|TlsTicketLifetimeSeconds| Method run to validate the data for the TlsTicketLifetimeSeconds property. |
 |UncommonOptions_Cert| Method run to validate the data for the UncommonOptions property of the Cert object. |
 |UncommonOptions_CertChain| Method run to validate the data for the UncommonOptions property of the CertChain object. |
 |UncommonOptions_CodeSign| Method run to validate the data for the UncommonOptions property of the CodeSign object. |
@@ -334,8 +337,12 @@ The methods of the ValidateProperty class are:
 |UncommonOptions_FTP2| Method run to validate the data for the UncommonOptions property of the FTP2 object. |
 |UncommonOptions_HMTLToText| Method run to validate the data for the UncommonOptions property of the HMTLToText object. |
 |UncommonOptions_HTTP| Method run to validate the data for the UncommonOptions property of the HTTP object. |
+|UncommonOptions_HTTPCurl| Method run to validate the data for the UncommonOptions property of the HTTPCurl object. |
 |UncommonOptions_HTTPResponse| Method run to validate the data for the UncommonOptions property of the HTTPResponse object. |
 |UncommonOptions_IMAP| Method run to validate the data for the UncommonOptions property of the IMAP object. |
+|UncommonOptions_Jwe| Method run to validate the data for the UncommonOptions property of the Jwe object. |
+|UncommonOptions_Jws| Method run to validate the data for the UncommonOptions property of the Jws object. |
+|UncommonOptions_Jwt| Method run to validate the data for the UncommonOptions property of the Jwt object. |
 |UncommonOptions_Mailman| Method run to validate the data for the UncommonOptions property of the Mailman object. |
 |UncommonOptions_OAuth1| Method run to validate the data for the UncommonOptions property of the OAuth1 object. |
 |UncommonOptions_OAuth2| Method run to validate the data for the UncommonOptions property of the OAuth2 object. |
@@ -343,6 +350,7 @@ The methods of the ValidateProperty class are:
 |UncommonOptions_PFX| Method run to validate the data for the PFX UncommonOptions property. |
 |UncommonOptions_Pkcs11| Method run to validate the data for the Pkcs11 UncommonOptions property. |
 |UncommonOptions_Rest| Method run to validate the data for the UncommonOptions property of the Rest object. |
+|UncommonOptions_Rsa| Method run to validate the data for the UncommonOptions property of the Rsa object. |
 |UncommonOptions_SCP| Method run to validate the data for the UncommonOptions property of the SCP object. |
 |UncommonOptions_SFTP| Method run to validate the data for the UncommonOptions property of the SFTP object. |
 |UncommonOptions_Socket| Method run to validate the data for the UncommonOptions property of the Socket object. |

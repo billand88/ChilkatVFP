@@ -1,11 +1,11 @@
 Lparameters toUpdateObject
 Local lcDate, ldDate
 
-lcDate = '20261023'
+lcDate = '20261123'
 
 With m.toUpdateObject
-	.VersionNumber    = '1.58 - ' + lcDate
-	.AvailableVersion = 'ChilkatVCX-1.58-9792-' + lcDate
+	.VersionNumber    = '1.59 - ' + lcDate
+	.AvailableVersion = 'ChilkatVCX-1.58-9823-' + lcDate
 	.Notes            = GetReleaseNotes()
 Endwith
 

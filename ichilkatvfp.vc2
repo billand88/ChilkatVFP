@@ -366,6 +366,16 @@ DEFINE CLASS ifileaccess AS fileaccess OF "chilkatvfp.vcx" 		&& Subclass of the 
 
 ENDDEFINE
 
+DEFINE CLASS iformats AS formats OF "chilkatvfp.vcx" 		&& Subclass of the ChilkatVFP Formats class.
+ 	*< CLASSDATA: Baseclass="custom" Timestamp="" Scale="Pixels" Uniqueid="" />
+
+	#INCLUDE "foxpro.h"
+	*<PropValue>
+		Name = "iformats"
+	*</PropValue>
+
+ENDDEFINE
+
 DEFINE CLASS iftp2 AS ftp2 OF "chilkatvfp.vcx" 		&& Subclass of the ChilkatVFP FTP2 class.
  	*< CLASSDATA: Baseclass="custom" Timestamp="" Scale="Pixels" Uniqueid="" />
 

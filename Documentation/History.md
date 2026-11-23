@@ -1,5 +1,17 @@
 
 History
+## Version 1.59
+*Released 11/23/2026*
+
+Man, Chilkat is cranking out the releases! Version 11.7.0 came out recently with support for QR Codes and Barcodes via the new Formats class. The Formats class will be a collection of one-offs like these.
+
+PDF and the Socket class got major updates in this release.
+
+Chilkat has updated their documentation - I noted some colors in the documentation but didn't look much closer - until recently. Chilkat has updated a lot of their property and method documentation. I've started to update this within ChilkatVFP but it's a long process to do so. The Chilkat.VCT has gotten noticeably bigger, and that's why. 
+
+The Task/TaskChain classes handle events, but had no event handler set, now fixed.
+
+The Cert/PrivateKey classes have events if the Chilkat version is 9.5.96 or above. The code turned on the event handler in that case (good!) but didn't supply the event handler when true. That's now fixed.
 
 ## Version 1.58
 *Released 10/23/2026*

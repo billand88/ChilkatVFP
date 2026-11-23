@@ -70,13 +70,14 @@ Project Manager: Bill Anderson - <chilkatvfp@gmail.com>
 
 This is a VFPX project that contains one VFP class library to wrap the Chilkat library objects: https://www.chilkatsoft.com/
 
-Version 1.58 -- Released 10/23/2026
+Version 1.59 -- Released 11/23/2026
 
-   Another code cleanup version. 
-
-   1) AI class - Fixed various typos in the code.
-   2) Code in the Destroy method within the Chilkat instance classes (StringBuilder, BinData, HashTable and a couple others) was moved to the Release method.
-   3) Added some missing UncommonOptions_* keywords to the ValidateProperty class.
+   1) QR Code and Barcode support via the new Formats class.
+   2) Compatibility with Chilkat version 11.7.0.
+   3) Added plenty of updated documentation to properties/methods in code. This will be an ongoing project.
+   4) Added three missing properties.
+   5) Task/TaskChain had no cEventHandler class set, now fixed. 
+   6) Cert/PrivateKey had no cEventHandler class set if relevant, now fixed.  
 
 endtext
 return lcNotes

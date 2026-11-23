@@ -10,7 +10,7 @@ AppID     = ChilkatVFP
 
 *Version number
 *A string, or enter pjx to use _VFP.ActiveProject.VersionNumber or, if defined PJXFile
-Version   = 1.58.9792
+Version   = 1.59.9823
 
 *Component of Thor or Tool. Use No for Tool.
 *Component = No
